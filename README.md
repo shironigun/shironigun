@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/now.svg" width="100%" alt="Now: leading AI feature definition, prototyping and evaluation, alongside the QA team. Learning machine learning and AI evaluation. Proof: 10 Claude Code plugins, 38 skills. Quality Gates adopted by 3 teams. 1st of 11 teams in an AI hackathon. A 183-page guide to working with Claude.">
+  <img src="assets/now.svg" width="100%" alt="Now: leading AI feature definition, prototyping and evaluation, alongside the QA team. Learning machine learning and AI evaluation. Proof: 11 Claude Code plugins, 41 skills. Quality Gates adopted by 3 teams. 1st of 11 teams in an AI hackathon. A 183-page guide to working with Claude.">
 </p>
 
 <p align="right"><img src="https://komarev.com/ghpvc/?username=shironigun&label=profile%20views&color=4A68F2&style=flat-square" alt="Profile views"></p>
@@ -27,13 +27,13 @@
 ## What I'm building
 
 <p align="center">
-  <a href="https://github.com/shironigun/marketplace"><img src="assets/marketplace.svg" width="100%" alt="Claude Code marketplace: 10 plugins and 38 skills, each built for one real job, and each waits for a person's yes before it writes. Plugins: qa-engineering (flagship), qa-toolkit, api-testing, ui-testing, bug-suite, release-notes-suite, feature-explainer, how-to-guides, design-intelligence, standout."></a>
+  <a href="https://github.com/shironigun/marketplace"><img src="assets/marketplace.svg" width="100%" alt="Claude Code marketplace: 11 plugins and 41 skills, each built for one real job, and each waits for a person's yes before it writes. Plugins: qa-engineering (flagship), qa-toolkit, api-testing, ui-testing, bug-suite, release-notes-suite, feature-explainer, how-to-guides, design-intelligence, screenplay, standout."></a>
 </p>
 
 
 
 <details>
-<summary><b>All 10 plugins</b> (open to see each one)</summary>
+<summary><b>All 11 plugins</b> (open to see each one)</summary>
 <br>
 
 <table>
@@ -56,6 +56,10 @@
   <tr>
     <td width="50%" valign="top"><a href="https://github.com/shironigun/marketplace/tree/main/plugins/design-intelligence"><img src="https://raw.githubusercontent.com/shironigun/marketplace/main/assets/readme/cards/design-intelligence.svg" alt="design-intelligence: From a Figma screen to compliant MUI code" width="100%"></a><br><sub>Co-authored with <a href="https://github.com/aishaimt002">Ayesha Imtiaz</a>.</sub></td>
     <td width="50%" valign="top"><a href="https://github.com/shironigun/marketplace/tree/main/plugins/standout"><img src="https://raw.githubusercontent.com/shironigun/marketplace/main/assets/readme/cards/standout.svg" alt="standout: A LinkedIn revamp built from facts you can back" width="100%"></a></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="https://github.com/shironigun/marketplace/tree/main/plugins/screenplay"><img src="https://raw.githubusercontent.com/shironigun/marketplace/main/assets/readme/cards/screenplay.svg" alt="screenplay: Films of your web app, rebuilt from its code with demo data" width="100%"></a></td>
+    <td width="50%" valign="top"></td>
   </tr>
 </table>
 
