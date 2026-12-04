@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="340" viewBox="0 0 600 340" role="img" aria-label="Redline: 19 specialised AI agents. Takes a user story to house-style test cases, Playwright automation, pipeline runs and bug reports. A person approves every write to Azure DevOps. Live demo · public code." font-family="'Schibsted Grotesk', 'Inter', 'Segoe UI Variable Display', 'Segoe UI', 'SF Pro Display', -apple-system, 'Helvetica Neue', Arial, sans-serif">
+<title>Redline: 19 specialised AI agents. Takes a user story to house-style test cases, Playwright automation, pipeline runs and bug reports. A person approves every write to Azure DevOps. Live demo · public code.</title>
+<defs>
+  <linearGradient id="w-redline-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#161920"/><stop offset="1" stop-color="#0F1115"/></linearGradient>
+  <radialGradient id="w-redline-glow" cx="1" cy="0" r="0.8"><stop offset="0" stop-color="#ff3b4e" stop-opacity=".16"/><stop offset="1" stop-color="#ff3b4e" stop-opacity="0"/></radialGradient>
+  <pattern id="w-redline-dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#fff" fill-opacity=".07"/></pattern>
+</defs>
+<rect width="600" height="340" rx="24" fill="url(#w-redline-bg)"/>
+<rect width="600" height="340" rx="24" fill="url(#w-redline-dots)"/>
+<rect width="600" height="340" rx="24" fill="url(#w-redline-glow)"/>
+<rect x=".5" y=".5" width="599" height="339" rx="24" fill="none" stroke="#262A32"/>
+<rect x="32" y="0" width="64" height="4" rx="2" fill="#ff3b4e"/>
+<g transform="translate(32 30) scale(0.9375)"><rect x="1" y="1" width="62" height="62" rx="13" fill="#0b0e16" stroke="#3a4670" stroke-width="2"/><rect x="12" y="14" width="30" height="6" rx="3" fill="#e7e9f0"/><rect x="12" y="29" width="34" height="6" rx="3" fill="#ff3b4e"/><circle cx="53" cy="32" r="4" fill="#ff3b4e"/><rect x="12" y="44" width="22" height="6" rx="3" fill="#e7e9f0"/></g>
+<text x="108" y="52" font-size="12.5" font-weight="700" letter-spacing="1.6" fill="#ff3b4e">AI AGENTS · QA WORKBENCH</text>
+<text x="108" y="82" font-size="27" font-weight="700" fill="#ECEDEF">Redline</text>
+<text x="32" y="132" font-size="16" fill="#B4B8C0">Takes a user story to house-style test cases, Playwright</text>
+<text x="32" y="155" font-size="16" fill="#B4B8C0">automation, pipeline runs and bug reports. A person approves every</text>
+<text x="32" y="178" font-size="16" fill="#B4B8C0">write to Azure DevOps.</text>
+<text x="32" y="234" font-size="34" font-weight="700" fill="#ff3b4e">19</text>
+<text x="84" y="232" font-size="15" fill="#8E939C">specialised AI agents</text>
+<rect x="32" y="256" width="71.6" height="28" rx="14" fill="#ff3b4e" fill-opacity=".1" stroke="#ff3b4e" stroke-opacity=".35"/><text x="67.8" y="275" text-anchor="middle" font-size="13" font-weight="600" fill="#B4B8C0">.NET 8</text>
+<rect x="111.6" y="256" width="86.8" height="28" rx="14" fill="#ff3b4e" fill-opacity=".1" stroke="#ff3b4e" stroke-opacity=".35"/><text x="155" y="275" text-anchor="middle" font-size="13" font-weight="600" fill="#B4B8C0">React 19</text>
+<rect x="206.39999999999998" y="256" width="102" height="28" rx="14" fill="#ff3b4e" fill-opacity=".1" stroke="#ff3b4e" stroke-opacity=".35"/><text x="257.4" y="275" text-anchor="middle" font-size="13" font-weight="600" fill="#B4B8C0">PostgreSQL</text>
+<rect x="316.4" y="256" width="94.39999999999999" height="28" rx="14" fill="#ff3b4e" fill-opacity=".1" stroke="#ff3b4e" stroke-opacity=".35"/><text x="363.59999999999997" y="275" text-anchor="middle" font-size="13" font-weight="600" fill="#B4B8C0">271 tests</text>
+<text x="568" y="316" text-anchor="end" font-size="13.5" font-weight="600" fill="#8E939C">Live demo · public code  →</text>
+</svg>

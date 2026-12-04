@@ -18,13 +18,68 @@
 
 <p align="right"><img src="https://komarev.com/ghpvc/?username=shironigun&label=profile%20views&color=4A68F2&style=flat-square" alt="Profile views"></p>
 
+## Selected work
+
+<p align="center">
+  <img src="assets/capabilities.svg" width="100%" alt="Capability map. Redline: applied AI and agents, AI evaluation and quality, developer tools and automation. Claude Code marketplace: applied AI and agents, AI evaluation and quality, developer tools and automation. Skills Evals Lab: applied AI and agents, AI evaluation and quality. Beacon: applied AI and agents, product and analytics. Portfolio: applied AI and agents, product and analytics. Web security labs: AI evaluation and quality.">
+</p>
+
+<sub>I define the product, specify every agent and flow, and review what comes back; AI agents write most of the code. Each card links to the work itself.</sub>
+
+### Applied AI and agents
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/shironigun/Redline"><img src="assets/work/redline.svg" width="100%" alt="Redline: 19 specialised AI agents take a user story to house-style test cases, Playwright automation, pipeline runs and bug reports. A person approves every write to Azure DevOps. .NET 8, React 19, PostgreSQL, 271 tests."></a>
+      <br><sub><a href="https://redline-demo.onrender.com">Live demo</a> · <a href="https://github.com/shironigun/Redline">Code</a> · <a href="https://github.com/shironigun/Redline#how-it-works">How it works</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/shironigun/marketplace"><img src="assets/work/marketplace.svg" width="100%" alt="Claude Code marketplace: 41 skills in 11 plugins for QA, bug filing, release notes, design review, guides and films. Each waits for a yes before it writes."></a>
+      <br><sub><a href="https://github.com/shironigun/marketplace#quick-start">Install</a> · <a href="https://github.com/shironigun/marketplace#the-catalog">Catalog</a> · <a href="https://github.com/shironigun/marketplace#trust--safety">Trust and safety</a></sub>
+    </td>
+  </tr>
+</table>
+
+### AI evaluation and quality
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://shironigun.github.io/case-studies/ai-evaluation"><img src="assets/work/evals.svg" width="100%" alt="Skills Evals Lab: how to decide an AI feature is ready when its answers change from run to run. A case counts only when 3 of 3 runs pass. A 17-lesson beginner course with six hands-on labs."></a>
+      <br><sub><a href="https://shironigun.github.io/case-studies/ai-evaluation">Case study</a> · <a href="https://shironigun.github.io/labs/skills-evals-lab.html">Open the lab</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/shironigun/PortSwigger-Learning"><img src="assets/work/security.svg" width="100%" alt="Web security labs: lab-by-lab notes from the PortSwigger Web Security Academy across access control, authentication, DOM-based vulnerabilities and XSS, with steps, payloads and takeaways."></a>
+      <br><sub><a href="https://github.com/shironigun/PortSwigger-Learning">Lab notes</a></sub>
+    </td>
+  </tr>
+</table>
+
+### Product and analytics
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://beacon-demo-2f8e.onrender.com"><img src="assets/work/beacon.svg" width="100%" alt="Beacon: a support-board dashboard for Azure DevOps. Every number recomputes from the filters, and any view saves as one offline HTML report. FastAPI, React, AI summaries."></a>
+      <br><sub><a href="https://beacon-demo-2f8e.onrender.com">Live demo</a> · code is private</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://shironigun.github.io"><img src="assets/work/portfolio.svg" width="100%" alt="Portfolio: 31 projects and case studies, the question each answered, what I decided and what shipped. React, Vite, GitHub Pages."></a>
+      <br><sub><a href="https://shironigun.github.io">Visit</a> · <a href="https://github.com/shironigun/shironigun.github.io">Code</a></sub>
+    </td>
+  </tr>
+</table>
+
+<sub>Both live demos run in your browser on fictional sample data, with a guided tour. No sign-up.</sub>
+
 ## How I work
 
 <p align="center">
   <img src="assets/track.svg" width="100%" alt="How I work: discover, define, design, prototype, deliver, release. AI agents build from my specifications, and every result is reviewed and tested before it counts.">
 </p>
 
-## What I'm building
+### Inside the marketplace
 
 <p align="center">
   <a href="https://github.com/shironigun/marketplace"><img src="assets/marketplace.svg" width="100%" alt="Claude Code marketplace: 11 plugins and 41 skills, each built for one real job, and each waits for a person's yes before it writes. Plugins: qa-engineering (flagship), qa-toolkit, api-testing, ui-testing, bug-suite, release-notes-suite, feature-explainer, how-to-guides, design-intelligence, screenplay, standout."></a>
@@ -64,26 +119,6 @@
 </table>
 
 </details>
-
-## Try them live
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <b>Redline</b><br>
-      <sub>QA workbench for Azure DevOps. AI agents turn user stories into test cases and bug reports; a person approves every write.</sub><br><br>
-      <a href="https://redline-demo.onrender.com"><img alt="Redline live demo" src="https://img.shields.io/badge/%E2%96%B6%20Live%20demo-Redline-ff3b4e?style=for-the-badge"></a>
-      <a href="https://github.com/shironigun/Redline"><img alt="Redline on GitHub" src="https://img.shields.io/badge/code-GitHub-3a4670?style=for-the-badge"></a>
-    </td>
-    <td width="50%" valign="top">
-      <b>Beacon</b><br>
-      <sub>Board analytics for Azure DevOps. Every number recomputes from your filters; any view saves as an offline report.</sub><br><br>
-      <a href="https://beacon-demo-2f8e.onrender.com"><img alt="Beacon live demo" src="https://img.shields.io/badge/%E2%96%B6%20Live%20demo-Beacon-f1b14f?style=for-the-badge"></a>
-    </td>
-  </tr>
-</table>
-
-<sub>Both demos run in your browser on fictional sample data, with a guided tour. No sign-up.</sub>
 
 ## Tools I work with
 
