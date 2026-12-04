@@ -65,6 +65,26 @@
 
 </details>
 
+## Try them live
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>Redline</b><br>
+      <sub>QA workbench for Azure DevOps. AI agents turn user stories into test cases and bug reports; a person approves every write.</sub><br><br>
+      <a href="https://redline-demo.onrender.com"><img alt="Redline live demo" src="https://img.shields.io/badge/%E2%96%B6%20Live%20demo-Redline-ff3b4e?style=for-the-badge"></a>
+      <a href="https://github.com/shironigun/Redline"><img alt="Redline on GitHub" src="https://img.shields.io/badge/code-GitHub-3a4670?style=for-the-badge"></a>
+    </td>
+    <td width="50%" valign="top">
+      <b>Beacon</b><br>
+      <sub>Board analytics for Azure DevOps. Every number recomputes from your filters; any view saves as an offline report.</sub><br><br>
+      <a href="https://beacon-demo-2f8e.onrender.com"><img alt="Beacon live demo" src="https://img.shields.io/badge/%E2%96%B6%20Live%20demo-Beacon-f1b14f?style=for-the-badge"></a>
+    </td>
+  </tr>
+</table>
+
+<sub>Both demos run in your browser on fictional sample data, with a guided tour. No sign-up.</sub>
+
 ## Tools I work with
 
 <p align="left">
