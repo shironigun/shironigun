@@ -21,7 +21,7 @@
 ## Selected work
 
 <p align="center">
-  <img src="assets/capabilities.svg" width="100%" alt="Capability map. Redline: applied AI and agents, AI evaluation and quality, developer tools and automation. Claude Code marketplace: applied AI and agents, AI evaluation and quality, developer tools and automation. Skills Evals Lab: applied AI and agents, AI evaluation and quality. Beacon: applied AI and agents, product and analytics. Portfolio: applied AI and agents, product and analytics. Web security labs: AI evaluation and quality.">
+  <img src="assets/capabilities.svg" width="100%" alt="Capability map. Redline: applied AI and agents, AI evaluation and quality, developer tools and automation. Claude Code marketplace: applied AI and agents, AI evaluation and quality, developer tools and automation. Skills Evals Lab: applied AI and agents, AI evaluation and quality. Beacon: applied AI and agents, product and analytics. Portfolio: applied AI and agents, product and analytics.">
 </p>
 
 <sub>I define the product, specify every agent and flow, and review what comes back; AI agents write most of the code. Each card links to the work itself.</sub>
@@ -41,20 +41,12 @@
   </tr>
 </table>
 
-### AI evaluation and quality
+### AI evaluation
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://shironigun.github.io/case-studies/ai-evaluation"><img src="assets/work/evals.svg" width="100%" alt="Skills Evals Lab: how to decide an AI feature is ready when its answers change from run to run. A case counts only when 3 of 3 runs pass. A 17-lesson beginner course with six hands-on labs."></a>
-      <br><sub><a href="https://shironigun.github.io/case-studies/ai-evaluation">Case study</a> · <a href="https://shironigun.github.io/labs/skills-evals-lab.html">Open the lab</a></sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/shironigun/PortSwigger-Learning"><img src="assets/work/security.svg" width="100%" alt="Web security labs: lab-by-lab notes from the PortSwigger Web Security Academy across access control, authentication, DOM-based vulnerabilities and XSS, with steps, payloads and takeaways."></a>
-      <br><sub><a href="https://github.com/shironigun/PortSwigger-Learning">Lab notes</a></sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://shironigun.github.io/case-studies/ai-evaluation"><img src="assets/work/evals.svg" width="50%" alt="Skills Evals Lab: how to decide an AI feature is ready when its answers change from run to run. A case counts only when 3 of 3 runs pass. A 17-lesson beginner course with six hands-on labs."></a>
+  <br><sub><a href="https://shironigun.github.io/case-studies/ai-evaluation">Case study</a> · <a href="https://shironigun.github.io/labs/skills-evals-lab.html">Open the lab</a></sub>
+</p>
 
 ### Product and analytics
 

@@ -28,8 +28,6 @@ const MARKS = {
   evals: (x, y, d) => `<g transform="translate(${x} ${y}) scale(${d / 200})"><rect width="200" height="200" rx="48" fill="#0f2a27" stroke="#1f4d47" stroke-width="4"/>${[56, 100, 144].map((cy) => `<rect x="82" y="${cy - 13}" width="80" height="26" rx="13" fill="#2dd4bf" fill-opacity=".18" stroke="#2dd4bf" stroke-width="3"/><circle cx="54" cy="${cy}" r="17" fill="#0f2a27" stroke="#2dd4bf" stroke-width="5"/><path d="M46 ${cy} l6 6 l11 -12" fill="none" stroke="#2dd4bf" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>`).join('')}</g>`,
   // The portfolio: a browser window with the site's little agent.
   portfolio: (x, y, d) => `<g transform="translate(${x} ${y}) scale(${d / 200})"><rect width="200" height="200" rx="48" fill="#1d1b2e" stroke="#3b3560" stroke-width="4"/><rect x="34" y="46" width="132" height="108" rx="14" fill="none" stroke="#a78bfa" stroke-width="6"/><path d="M34 72 H166" stroke="#a78bfa" stroke-width="6"/><circle cx="50" cy="59" r="4.5" fill="#a78bfa"/><circle cx="64" cy="59" r="4.5" fill="#a78bfa"/><rect x="80" y="92" width="40" height="36" rx="10" fill="#a78bfa"/><circle cx="92" cy="108" r="4.5" fill="#1d1b2e"/><circle cx="108" cy="108" r="4.5" fill="#1d1b2e"/><path d="M100 92 V82" stroke="#a78bfa" stroke-width="5" stroke-linecap="round"/><circle cx="100" cy="79" r="5" fill="#a78bfa"/></g>`,
-  // Security labs: a shield with a check.
-  security: (x, y, d) => `<g transform="translate(${x} ${y}) scale(${d / 200})"><rect width="200" height="200" rx="48" fill="#2b1a12" stroke="#5a3320" stroke-width="4"/><path d="M100 36 L152 56 V100 C152 134 128 156 100 166 C72 156 48 134 48 100 V56 Z" fill="#FF6633" fill-opacity=".16" stroke="#FF6633" stroke-width="7" stroke-linejoin="round"/><path d="M78 102 l15 15 l30 -32" fill="none" stroke="#FF6633" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></g>`,
 };
 
 // ---- The work. `area` places it in the capability matrix; `kpi` is the project's own headline number. ----
@@ -59,11 +57,6 @@ const WORK = [
     kpi: ['31', 'projects and case studies'], meta: ['React', 'Vite', 'GitHub Pages'],
     links: 'Live site · public code', href: 'https://shironigun.github.io',
     nav: 'Case studies and the thinking behind them' },
-  { slug: 'security', name: 'Web security labs', accent: '#FF6633', eyebrow: 'Security testing practice',
-    line: 'Lab-by-lab notes from the PortSwigger Web Security Academy: access control, authentication, DOM-based bugs and XSS, with steps, payloads and takeaways.',
-    kpi: ['4', 'vulnerability classes, lab by lab'], meta: ['Burp Suite', 'Write-ups'],
-    links: 'Public notes', href: 'https://github.com/shironigun/PortSwigger-Learning',
-    nav: 'PortSwigger Academy lab write-ups' },
 ];
 
 // Which capabilities each project actually exercises (from what each one does, not aspiration).
@@ -74,7 +67,6 @@ const MATRIX = {
   evals: [1, 1, 0, 0],
   beacon: [1, 0, 0, 1],
   portfolio: [1, 0, 0, 1],
-  security: [0, 1, 0, 0],
 };
 
 // ---- Helpers ----
