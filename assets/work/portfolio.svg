@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="340" viewBox="0 0 600 340" role="img" aria-label="Portfolio: 31 projects and case studies. The case studies behind the work: the question each project answered, what I decided, and what shipped. Built with AI agents, reviewed by me. Live site · public code." font-family="'Schibsted Grotesk', 'Inter', 'Segoe UI Variable Display', 'Segoe UI', 'SF Pro Display', -apple-system, 'Helvetica Neue', Arial, sans-serif">
+<title>Portfolio: 31 projects and case studies. The case studies behind the work: the question each project answered, what I decided, and what shipped. Built with AI agents, reviewed by me. Live site · public code.</title>
+<defs>
+  <linearGradient id="w-portfolio-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#161920"/><stop offset="1" stop-color="#0F1115"/></linearGradient>
+  <radialGradient id="w-portfolio-glow" cx="1" cy="0" r="0.8"><stop offset="0" stop-color="#a78bfa" stop-opacity=".16"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient>
+  <pattern id="w-portfolio-dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#fff" fill-opacity=".07"/></pattern>
+</defs>
+<rect width="600" height="340" rx="24" fill="url(#w-portfolio-bg)"/>
+<rect width="600" height="340" rx="24" fill="url(#w-portfolio-dots)"/>
+<rect width="600" height="340" rx="24" fill="url(#w-portfolio-glow)"/>
+<rect x=".5" y=".5" width="599" height="339" rx="24" fill="none" stroke="#262A32"/>
+<rect x="32" y="0" width="64" height="4" rx="2" fill="#a78bfa"/>
+<g transform="translate(32 30) scale(0.3)"><rect width="200" height="200" rx="48" fill="#1d1b2e" stroke="#3b3560" stroke-width="4"/><rect x="34" y="46" width="132" height="108" rx="14" fill="none" stroke="#a78bfa" stroke-width="6"/><path d="M34 72 H166" stroke="#a78bfa" stroke-width="6"/><circle cx="50" cy="59" r="4.5" fill="#a78bfa"/><circle cx="64" cy="59" r="4.5" fill="#a78bfa"/><rect x="80" y="92" width="40" height="36" rx="10" fill="#a78bfa"/><circle cx="92" cy="108" r="4.5" fill="#1d1b2e"/><circle cx="108" cy="108" r="4.5" fill="#1d1b2e"/><path d="M100 92 V82" stroke="#a78bfa" stroke-width="5" stroke-linecap="round"/><circle cx="100" cy="79" r="5" fill="#a78bfa"/></g>
+<text x="108" y="52" font-size="12.5" font-weight="700" letter-spacing="1.6" fill="#a78bfa">PRODUCT · CASE STUDIES</text>
+<text x="108" y="82" font-size="27" font-weight="700" fill="#ECEDEF">Portfolio</text>
+<text x="32" y="132" font-size="16" fill="#B4B8C0">The case studies behind the work: the question each project</text>
+<text x="32" y="155" font-size="16" fill="#B4B8C0">answered, what I decided, and what shipped. Built with AI agents,</text>
+<text x="32" y="178" font-size="16" fill="#B4B8C0">reviewed by me.</text>
+<text x="32" y="234" font-size="34" font-weight="700" fill="#a78bfa">31</text>
+<text x="84" y="232" font-size="15" fill="#8E939C">projects and case studies</text>
+<rect x="32" y="256" width="64" height="28" rx="14" fill="#a78bfa" fill-opacity=".1" stroke="#a78bfa" stroke-opacity=".35"/><text x="64" y="275" text-anchor="middle" font-size="13" font-weight="600" fill="#B4B8C0">React</text>
+<rect x="104" y="256" width="56.4" height="28" rx="14" fill="#a78bfa" fill-opacity=".1" stroke="#a78bfa" stroke-opacity=".35"/><text x="132.2" y="275" text-anchor="middle" font-size="13" font-weight="600" fill="#B4B8C0">Vite</text>
+<rect x="168.4" y="256" width="117.19999999999999" height="28" rx="14" fill="#a78bfa" fill-opacity=".1" stroke="#a78bfa" stroke-opacity=".35"/><text x="227" y="275" text-anchor="middle" font-size="13" font-weight="600" fill="#B4B8C0">GitHub Pages</text>
+<text x="568" y="316" text-anchor="end" font-size="13.5" font-weight="600" fill="#8E939C">Live site · public code  →</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="340" viewBox="0 0 600 340" role="img" aria-label="Skills Evals Lab: 3 of 3 runs must pass before a case counts. How to decide an AI feature is ready when its answers change from run to run, and a 17-lesson beginner course with six hands-on labs. Case study · interactive lab." font-family="'Schibsted Grotesk', 'Inter', 'Segoe UI Variable Display', 'Segoe UI', 'SF Pro Display', -apple-system, 'Helvetica Neue', Arial, sans-serif">
+<title>Skills Evals Lab: 3 of 3 runs must pass before a case counts. How to decide an AI feature is ready when its answers change from run to run, and a 17-lesson beginner course with six hands-on labs. Case study · interactive lab.</title>
+<defs>
+  <linearGradient id="w-evals-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#161920"/><stop offset="1" stop-color="#0F1115"/></linearGradient>
+  <radialGradient id="w-evals-glow" cx="1" cy="0" r="0.8"><stop offset="0" stop-color="#2dd4bf" stop-opacity=".16"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/></radialGradient>
+  <pattern id="w-evals-dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#fff" fill-opacity=".07"/></pattern>
+</defs>
+<rect width="600" height="340" rx="24" fill="url(#w-evals-bg)"/>
+<rect width="600" height="340" rx="24" fill="url(#w-evals-dots)"/>
+<rect width="600" height="340" rx="24" fill="url(#w-evals-glow)"/>
+<rect x=".5" y=".5" width="599" height="339" rx="24" fill="none" stroke="#262A32"/>
+<rect x="32" y="0" width="64" height="4" rx="2" fill="#2dd4bf"/>
+<g transform="translate(32 30) scale(0.3)"><rect width="200" height="200" rx="48" fill="#0f2a27" stroke="#1f4d47" stroke-width="4"/><rect x="82" y="43" width="80" height="26" rx="13" fill="#2dd4bf" fill-opacity=".18" stroke="#2dd4bf" stroke-width="3"/><circle cx="54" cy="56" r="17" fill="#0f2a27" stroke="#2dd4bf" stroke-width="5"/><path d="M46 56 l6 6 l11 -12" fill="none" stroke="#2dd4bf" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><rect x="82" y="87" width="80" height="26" rx="13" fill="#2dd4bf" fill-opacity=".18" stroke="#2dd4bf" stroke-width="3"/><circle cx="54" cy="100" r="17" fill="#0f2a27" stroke="#2dd4bf" stroke-width="5"/><path d="M46 100 l6 6 l11 -12" fill="none" stroke="#2dd4bf" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><rect x="82" y="131" width="80" height="26" rx="13" fill="#2dd4bf" fill-opacity=".18" stroke="#2dd4bf" stroke-width="3"/><circle cx="54" cy="144" r="17" fill="#0f2a27" stroke="#2dd4bf" stroke-width="5"/><path d="M46 144 l6 6 l11 -12" fill="none" stroke="#2dd4bf" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="108" y="52" font-size="12.5" font-weight="700" letter-spacing="1.6" fill="#2dd4bf">AI EVALUATION</text>
+<text x="108" y="82" font-size="27" font-weight="700" fill="#ECEDEF">Skills Evals Lab</text>
+<text x="32" y="132" font-size="16" fill="#B4B8C0">How to decide an AI feature is ready when its answers change from</text>
+<text x="32" y="155" font-size="16" fill="#B4B8C0">run to run, and a 17-lesson beginner course with six hands-on</text>
+<text x="32" y="178" font-size="16" fill="#B4B8C0">labs.</text>
+<text x="32" y="234" font-size="34" font-weight="700" fill="#2dd4bf">3 of 3</text>
+<text x="138" y="232" font-size="15" fill="#8E939C">runs must pass before a case counts</text>
+<rect x="32" y="256" width="109.6" height="28" rx="14" fill="#2dd4bf" fill-opacity=".1" stroke="#2dd4bf" stroke-opacity=".35"/><text x="86.8" y="275" text-anchor="middle" font-size="13" font-weight="600" fill="#B4B8C0">Eval design</text>
+<rect x="149.6" y="256" width="124.8" height="28" rx="14" fill="#2dd4bf" fill-opacity=".1" stroke="#2dd4bf" stroke-opacity=".35"/><text x="212" y="275" text-anchor="middle" font-size="13" font-weight="600" fill="#B4B8C0">Repeated runs</text>
+<rect x="282.4" y="256" width="102" height="28" rx="14" fill="#2dd4bf" fill-opacity=".1" stroke="#2dd4bf" stroke-opacity=".35"/><text x="333.4" y="275" text-anchor="middle" font-size="13" font-weight="600" fill="#B4B8C0">17 lessons</text>
+<text x="568" y="316" text-anchor="end" font-size="13.5" font-weight="600" fill="#8E939C">Case study · interactive lab  →</text>
+</svg>

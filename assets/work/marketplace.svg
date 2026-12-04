@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="340" viewBox="0 0 600 340" role="img" aria-label="Claude Code marketplace: 41 skills in 11 plugins. Plugins for the work around shipping software: QA, bug filing, release notes, design review, guides and films. Each waits for a yes before it writes. Public code · one-line install." font-family="'Schibsted Grotesk', 'Inter', 'Segoe UI Variable Display', 'Segoe UI', 'SF Pro Display', -apple-system, 'Helvetica Neue', Arial, sans-serif">
+<title>Claude Code marketplace: 41 skills in 11 plugins. Plugins for the work around shipping software: QA, bug filing, release notes, design review, guides and films. Each waits for a yes before it writes. Public code · one-line install.</title>
+<defs>
+  <linearGradient id="w-marketplace-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#161920"/><stop offset="1" stop-color="#0F1115"/></linearGradient>
+  <radialGradient id="w-marketplace-glow" cx="1" cy="0" r="0.8"><stop offset="0" stop-color="#7c9cff" stop-opacity=".16"/><stop offset="1" stop-color="#7c9cff" stop-opacity="0"/></radialGradient>
+  <pattern id="w-marketplace-dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#fff" fill-opacity=".07"/></pattern>
+</defs>
+<rect width="600" height="340" rx="24" fill="url(#w-marketplace-bg)"/>
+<rect width="600" height="340" rx="24" fill="url(#w-marketplace-dots)"/>
+<rect width="600" height="340" rx="24" fill="url(#w-marketplace-glow)"/>
+<rect x=".5" y=".5" width="599" height="339" rx="24" fill="none" stroke="#262A32"/>
+<rect x="32" y="0" width="64" height="4" rx="2" fill="#7c9cff"/>
+<g transform="translate(32 30) scale(0.3)"><rect width="200" height="200" rx="48" fill="#151d3b" stroke="#2c3a6e" stroke-width="4"/><g transform="translate(20 22) scale(0.8)"><rect x="80" y="30" width="12" height="40" rx="6" fill="#c7d0e6"/><rect x="108" y="30" width="12" height="40" rx="6" fill="#c7d0e6"/><rect x="62" y="64" width="76" height="62" rx="16" fill="#7c9cff"/><path d="M100 126 V146 C100 170 70 168 58 182" fill="none" stroke="#7c9cff" stroke-width="12" stroke-linecap="round"/><circle cx="100" cy="95" r="9" fill="#151d3b"/></g></g>
+<text x="108" y="52" font-size="12.5" font-weight="700" letter-spacing="1.6" fill="#7c9cff">AGENT SKILLS · DEVELOPER TOOLS</text>
+<text x="108" y="82" font-size="27" font-weight="700" fill="#ECEDEF">Claude Code marketplace</text>
+<text x="32" y="132" font-size="16" fill="#B4B8C0">Plugins for the work around shipping software: QA, bug filing,</text>
+<text x="32" y="155" font-size="16" fill="#B4B8C0">release notes, design review, guides and films. Each waits for a</text>
+<text x="32" y="178" font-size="16" fill="#B4B8C0">yes before it writes.</text>
+<text x="32" y="234" font-size="34" font-weight="700" fill="#7c9cff">41</text>
+<text x="84" y="232" font-size="15" fill="#8E939C">skills in 11 plugins</text>
+<rect x="32" y="256" width="109.6" height="28" rx="14" fill="#7c9cff" fill-opacity=".1" stroke="#7c9cff" stroke-opacity=".35"/><text x="86.8" y="275" text-anchor="middle" font-size="13" font-weight="600" fill="#B4B8C0">Claude Code</text>
+<rect x="149.6" y="256" width="48.8" height="28" rx="14" fill="#7c9cff" fill-opacity=".1" stroke="#7c9cff" stroke-opacity=".35"/><text x="174" y="275" text-anchor="middle" font-size="13" font-weight="600" fill="#B4B8C0">MCP</text>
+<rect x="206.39999999999998" y="256" width="102" height="28" rx="14" fill="#7c9cff" fill-opacity=".1" stroke="#7c9cff" stroke-opacity=".35"/><text x="257.4" y="275" text-anchor="middle" font-size="13" font-weight="600" fill="#B4B8C0">Playwright</text>
+<rect x="316.4" y="256" width="117.19999999999999" height="28" rx="14" fill="#7c9cff" fill-opacity=".1" stroke="#7c9cff" stroke-opacity=".35"/><text x="375" y="275" text-anchor="middle" font-size="13" font-weight="600" fill="#B4B8C0">CI-validated</text>
+<text x="568" y="316" text-anchor="end" font-size="13.5" font-weight="600" fill="#8E939C">Public code · one-line install  →</text>
+</svg>
