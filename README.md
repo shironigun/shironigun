@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://shironigun.github.io"><img src="assets/pill-portfolio.svg" alt="Portfolio" height="36"></a>
-  <a href="https://shironigun.github.io/resumes/Mahmood_Ahmad_Resume.pdf"><img src="assets/pill-resume.svg" alt="Resume (PDF)" height="36"></a>
+  <a href="https://shironigun.github.io/resumes/Mahmood_Ahmad.pdf"><img src="assets/pill-resume.svg" alt="Resume (PDF)" height="36"></a>
   <a href="https://www.linkedin.com/in/shironigun"><img src="assets/pill-linkedin.svg" alt="LinkedIn" height="36"></a>
   <a href="https://x.com/shironigun"><img src="assets/pill-x.svg" alt="X" height="36"></a>
   <a href="https://www.instagram.com/shironigun"><img src="assets/pill-instagram.svg" alt="Instagram" height="36"></a>
@@ -26,6 +26,8 @@
 
 <sub>I define the product, specify every agent and flow, and review what comes back; AI agents write most of the code. Each card links to the work itself.</sub>
 
+<sub>The evidence by area, on my portfolio: <a href="https://shironigun.github.io/ai-product-management">AI product management</a> · <a href="https://shironigun.github.io/ai-evaluation">AI evaluation</a> · <a href="https://shironigun.github.io/ai-agents">AI agents and MCP</a> · <a href="https://shironigun.github.io/ai-quality-engineering">AI quality engineering</a> · <a href="https://shironigun.github.io/writing">Writing and talks</a></sub>
+
 ### Applied AI and agents
 
 <table>
@@ -45,7 +47,7 @@
 
 <p align="center">
   <a href="https://shironigun.github.io/case-studies/ai-evaluation"><img src="assets/work/evals.svg" width="50%" alt="Skills Evals Lab: how to decide an AI feature is ready when its answers change from run to run. A case counts only when 3 of 3 runs pass. A 17-lesson beginner course with six hands-on labs."></a>
-  <br><sub><a href="https://shironigun.github.io/case-studies/ai-evaluation">Case study</a> · <a href="https://shironigun.github.io/labs/skills-evals-lab.html">Open the lab</a></sub>
+  <br><sub><a href="https://shironigun.github.io/case-studies/ai-evaluation">Case study</a> · <a href="https://shironigun.github.io/labs/skills-evals-lab.html">Open the lab</a> · <a href="https://shironigun.github.io/ai-evaluation">All AI evaluation work</a></sub>
 </p>
 
 ### Product and analytics
